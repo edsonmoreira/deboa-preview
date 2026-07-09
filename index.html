@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeBoa — Vista a sua realidade</title>
+<meta name="description" content="DeBoa — camisetas com frases autorais. Vida real, humor inteligente, tô de boa.">
+<style>
+  :root{
+    --preto:#111111;
+    --branco:#ffffff;
+    --cinza:#8a8a8a;
+    --cinza-claro:#f2f0ec;
+    --bege:#e9e2d3;
+    --laranja:#E8630A;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background:var(--preto);
+    color:var(--branco);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:1100px; margin:0 auto; padding:0 24px;}
+
+  header{
+    position:sticky; top:0; z-index:10;
+    background:rgba(17,17,17,0.92);
+    backdrop-filter: blur(6px);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; padding:16px 0;}
+  .nav img{height:32px; display:block;}
+  .nav .cta{
+    background:var(--laranja); color:var(--branco); font-weight:700;
+    padding:10px 20px; border-radius:100px; font-size:14px; letter-spacing:.02em;
+  }
+
+  .hero{
+    padding:100px 0 80px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+  .hero .tag{
+    display:inline-block; color:var(--laranja); font-weight:700;
+    letter-spacing:.12em; text-transform:uppercase; font-size:12px; margin-bottom:20px;
+  }
+  .hero h1{
+    font-size:clamp(40px, 7vw, 84px);
+    font-weight:800; letter-spacing:-0.02em; line-height:1.02;
+  }
+  .hero h1 span{color:var(--laranja);}
+  .hero p{
+    color:var(--cinza); font-size:18px; max-width:520px; margin:24px auto 36px;
+  }
+  .btn-row{display:flex; gap:14px; justify-content:center; flex-wrap:wrap;}
+  .btn{
+    padding:14px 28px; border-radius:100px; font-weight:700; font-size:15px;
+  }
+  .btn.primary{background:var(--laranja); color:var(--branco);}
+  .btn.secondary{border:1px solid rgba(255,255,255,0.3); color:var(--branco);}
+  .badge{
+    margin-top:36px; font-size:12px; color:var(--cinza); text-transform:uppercase; letter-spacing:.08em;
+  }
+
+  section{padding:80px 0;}
+  .section-title{
+    font-size:13px; text-transform:uppercase; letter-spacing:.14em; color:var(--laranja);
+    font-weight:700; margin-bottom:16px;
+  }
+  .section-head h2{font-size:clamp(28px,4vw,42px); font-weight:800; margin-bottom:48px; max-width:700px;}
+
+  .frases{
+    display:flex; flex-wrap:wrap; gap:14px;
+  }
+  .frase-chip{
+    background:var(--cinza-claro); color:var(--preto);
+    padding:16px 22px; border-radius:14px; font-weight:700; font-size:17px;
+  }
+  .frase-chip.dark{background:#1d1d1d; color:var(--branco); border:1px solid rgba(255,255,255,0.12);}
+
+  .colecoes-grid{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:1px;
+    background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.08);
+  }
+  .colecao{
+    background:var(--preto); padding:28px 24px; min-height:120px;
+    display:flex; flex-direction:column; justify-content:space-between;
+  }
+  .colecao .n{color:var(--laranja); font-weight:800; font-size:13px;}
+  .colecao .t{font-size:19px; font-weight:700; margin-top:10px;}
+  .colecao.destaque{background:var(--laranja);}
+  .colecao.destaque .n{color:rgba(255,255,255,0.7);}
+
+  footer{
+    border-top:1px solid rgba(255,255,255,0.08);
+    padding:48px 0; color:var(--cinza); font-size:13px;
+  }
+  footer .foot-row{display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px;}
+  footer strong{color:var(--branco);}
+  .test-flag{
+    background:var(--bege); color:var(--preto); text-align:center; font-size:13px;
+    font-weight:700; padding:8px 12px; letter-spacing:.02em;
+  }
+</style>
+</head>
+<body>
+
+  <div class="test-flag">PRÉVIA DE TESTE — layout provisório para validação interna, ainda não é a loja oficial</div>
+
+  <header>
+    <div class="wrap nav">
+      <img src="assets/logo-branco.png" alt="DeBoa">
+      <a class="cta" href="https://deboa.store" target="_blank" rel="noopener">Ir para a loja</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="tag">Camisetas com frases autorais</span>
+      <h1>Tô de <span>boa.</span></h1>
+      <p>Moda casual com humor inteligente e identificação imediata. Vida real, sem filtro, estampada.</p>
+      <div class="btn-row">
+        <a class="btn primary" href="https://deboa.store" target="_blank" rel="noopener">Ver coleções</a>
+        <a class="btn secondary" href="#colecoes">Explorar</a>
+      </div>
+      <div class="badge">deboa.store · em estruturação</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title">Banco de frases</div>
+        <h2>Frases que a gente usaria na própria camiseta.</h2>
+      </div>
+      <div class="frases">
+        <div class="frase-chip">Eu reclamo, mas resolvo.</div>
+        <div class="frase-chip dark">Calma, caraio.</div>
+        <div class="frase-chip">Só observando.</div>
+        <div class="frase-chip dark">Bom dia é o caralho!</div>
+        <div class="frase-chip">Treina que passa.</div>
+        <div class="frase-chip dark">Ontem. Agora. Amanhã.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="colecoes">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title">10 coleções ativas</div>
+        <h2>Cada coleção nasce de um jeito de encarar o dia.</h2>
+      </div>
+      <div class="colecoes-grid">
+        <div class="colecao destaque"><span class="n">01</span><span class="t">Tô de Boa</span></div>
+        <div class="colecao"><span class="n">02</span><span class="t">Vida Real</span></div>
+        <div class="colecao"><span class="n">03</span><span class="t">Humor Adulto</span></div>
+        <div class="colecao"><span class="n">04</span><span class="t">Café e Sobrevivência</span></div>
+        <div class="colecao"><span class="n">05</span><span class="t">Trabalho &amp; Produtividade</span></div>
+        <div class="colecao"><span class="n">06</span><span class="t">Treina que Passa</span></div>
+        <div class="colecao"><span class="n">07</span><span class="t">Relacionamentos</span></div>
+        <div class="colecao"><span class="n">08</span><span class="t">Só Observando</span></div>
+        <div class="colecao"><span class="n">09</span><span class="t">Sincericídio</span></div>
+        <div class="colecao"><span class="n">10</span><span class="t">Datas Comemorativas</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-row">
+      <div>
+        <strong>DeBoa</strong> — ACR Comércio e Consultoria Ltda<br>
+        CNPJ 58.757.761/0001-72
+      </div>
+      <div>
+        Loja oficial: <strong><a href="https://deboa.store" target="_blank" rel="noopener">deboa.store</a></strong><br>
+        Institucional: acrsignature.com.br
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
